@@ -95,13 +95,13 @@ footer {
     $page=$_GET['page'];
     switch ($page){
         case 'london':
-        include 'ITE397/london.php';
+        include 'london.php';
         break;
         case 'paris':
-        include 'ITE397/paris.php';
+        include 'paris.php';
         break;
         case 'tokyo':
-        include 'ITE397/tokyo.php';
+        include 'tokyo.php';
         break;
         
     }
